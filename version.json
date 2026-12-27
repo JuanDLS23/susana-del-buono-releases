@@ -1,0 +1,8 @@
+{
+  "version": "v1.0.11",
+  "size": 45438464,
+  "download_url": "https://github.com/JuanDLS23/susana-del-buono-releases/raw/main/SusanaDelBuono.exe",
+  "release_url": "https://github.com/JuanDLS23/susana-del-buono-releases",
+  "notes": "Nuevo Dashboard del Instituto (alumnos presencial/online, mapa de cursos y cupos, agenda semanal, cumpleaños del mes con WhatsApp y últimas inscripciones) separado de Administración. Cursos con modalidad Presencial, Online o Mixto y cupos independientes (ej: 10 presenciales + online ilimitados).",
+  "published_at": "2026-12-27T17:38:00Z"
+}
